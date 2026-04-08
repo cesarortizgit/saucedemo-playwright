@@ -1,0 +1,7 @@
+{
+    "coda.advancedSettings": {
+        "backendPort": 54876,
+        "headersTimeout": 600000,
+        "bodyTimeout": 600000
+    }
+}
